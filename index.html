@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Craft Brewery Taplist Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Craft Brewery Taplist Manager</h1>
+
+    <div class="controls">
+      <input type="text" id="searchBox" class="search-input" placeholder="Search by beer name or style...">
+      <button id="addBeerBtn" class="btn">Add New Beer</button>
+    </div>
+
+    <div id="emptyMessage" class="empty-state"> No data found matching those criteria.</div>
+    <div id="loading" class="loader"></div>
+
+    <table id="beerTable">
+      <thead>
+        <tr>
+          <th>Tap</th>
+          <th>Beer Name</th>
+          <th>Style</th>
+          <th>ABV%</th>
+          <th>Volume Status</th>
+        </tr>
+        </thead>
+
+        <tbody id="tableBody">
+        <tr>
+          <td>1</td>
+          <td>Industrial Stout</td>
+          <td>Stout</td>
+          <td>6.2%</td>
+          <td>Full</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Signal Noise IPA</td>
+          <td>West Coast IPA</td>
+          <td>7.0%</td>
+          <td>Half</td>
+        </tr>
+        </tbody>
+        </table>
+  </div>
+
+  <div id="formModal" class="modal-overlay">
+    <div class="modal-box">
+      <h2>Add New Tap Selection</h2>
+      
+      <div class="form-group">
+        <label for="tapNum">Tap Number</label>
+        <input type="number" id="tapNum" class="form-input">
+      </div>
+
+      <div class="form-group">
+        <label for="beerName">Beer Name</label>
+        <input type="text" id="beerName" class="form-input">
+      </div>
+
+      <div class="form-group">
+        <label for="beerStyle">Style</label>
+        <input type="text" id="beerStyle" class="form-input">
+      </div>
+
+      <div class="form-group">
+        <label for="beerABV">ABV %</label>
+        <input type="text" id="beerABV" class="form-input">
+      </div>
+
+      <div class="form-group">
+        <label for="beerVol">Volume Status</label>
+        <input type="text" id="beerVol" class="form-input">
+      </div>
+
+      <div class="modal-buttons">
+        <button id="cancelBtn" class="btn btn-cancel">Cancel</button>
+        <button id="saveBtn" class="btn">Save Selection</button>
+      </div>
+      </div>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
